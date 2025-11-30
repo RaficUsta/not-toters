@@ -1,0 +1,133 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+
+
+
+
+:root{
+  --primary-color: #03843d;
+  --secondary-color: #fbef53;
+  
+}
+
+
+/* nav */
+
+.navbar {
+  width: 100%;
+  background: var(--primary-color);
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  
+  
+}
+
+.logo a { color: #fff; text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 6px 8px;
+  display: inline-block;
+}
+
+.hamburger {
+  display: none; /* hide on desktop */
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 6px;
+}
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #fff;
+  margin: 4px 0;
+  transition: transform .25s ease, opacity .25s ease;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 58px;
+    right: 0;
+    background: var(--primary-color);
+    flex-direction: column;
+    padding: 12px;
+    gap: 12px;
+    width: 200px;
+    border-radius: 0 0 0 8px;
+    transform: translateX(calc(100% + 50px));
+
+    /* transform: translateX(100vw);  */
+    transition: transform .3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,.3);
+    z-index: 999;              /* ensure it floats above content */
+    will-change: transform;
+  }
+
+  /* when open, slide in */
+  .nav-links.open {
+    transform: translateX(0);
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+}
+
+
+/* footer */
+
+footer {
+  width: 100%;
+  background: var(--primary-color);
+  color: #fff;
+  padding-top: 70px;
+  padding-bottom: 70px;
+  
+  
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  border-radius: 70% / 30% 30% 0 0;
+}
+.footer-item {
+  font-size: 17px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+.footer-item {
+  font-size: 20px;
+  cursor: pointer;
+}
+}
+
+
+

@@ -1,0 +1,84 @@
+<!-- components/carousel.html -->
+<div class="carousel">
+  <div class="carousel-track">
+    <div class="slide-container">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT5fpP0g9w6YNSOsPXMjbmJ6QZa-urlobBAg&s" class="slide">
+      <div class="caption">
+        <h2>test</h2>
+        resoltion
+      </div>
+    </div>
+
+    <div class="slide-container">
+      <img src="https://preview.redd.it/which-first-hollow-knight-or-silksong-v0-g2nvn4okg0pf1.jpeg?auto=webp&s=12ad1c9c47e68c63768d31c9f3b3395455587d32" class="slide">
+      <div class="caption">
+        <h2>test</h2>
+        resoltion<br>resoltion<br> resoltion
+      </div>
+    </div>
+  </div>
+
+  <button class="arrow left">&#10094;</button>
+  <button class="arrow right">&#10095;</button>
+</div>
+
+<!-- optional: component-scoped styles -->
+<style>
+/* keep them scoped to .carousel so multiple instances won't conflict */
+.carousel {
+  position: relative;
+  width: 80%;
+  height: 550px;
+  overflow: hidden;
+  border-radius: 12px ;
+  margin: 0 auto;
+  background:rgb(200, 202, 188);
+}
+@media (max-width: 600px) {
+  .carousel {
+    width: 90%;
+  }
+  
+}
+.carousel-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+.slide-container {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  padding-bottom: 10px;
+}
+.slide {
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display:block;
+  margin: 0 auto;
+}
+.caption {
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.35);
+  border: none;
+  color: white;
+  font-size: 36px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.left { left: 18px; }
+.right { right: 18px; }
+.arrow:hover { background: rgba(0,0,0,0.6); }
+</style>

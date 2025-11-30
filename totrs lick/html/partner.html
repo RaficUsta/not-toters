@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Partner</title>
+     <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/nav.js"></script>
+    <link rel="stylesheet" href="../css/partner.css">
+    <link rel="stylesheet" href="../css/deliver.css">
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    
+    <div class="home-image-container" >
+      <div class="InImageText">
+        <div class="ImageText">
+         Fast & easy delivery.
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="DFTparent" >
+        <h1>Partner with Us</h1>
+        <h3 style="max-width: 75%; text-align: center;">We offer an end-to-end logistics service that makes it incredibly easy to deliver to customers everywhere.</h3>
+    </div>
+    <div class="DDcripshonParent">
+        <div class="DDcripshon" >
+            <img src="https://images.squarespace-cdn.com/content/v1/570b5c4162cd9478edc625af/1551277607810-H39DUS1JU8IHFWGIFPJK/Partners-2.jpg?format=750w" alt="work hours" class="DDcripshonimage">
+            <div class="DDcripshontext">
+                <h2>INCREMENTAL SALES AND EXPOSURE</h2>
+                <p >Increase your sales and reach new customers. Our commercial team is here to make your growth journey simple.</p>
+
+            </div>
+        </div>
+        <div class="DDcripshon" >
+            <img src="https://images.squarespace-cdn.com/content/v1/570b5c4162cd9478edc625af/1551288887362-4IWRY6EIF4AIFYNHOF14/partners-4.jpg?format=750w" alt="earn" class="DDcripshonimage">
+            <div class="DDcripshontext">
+                <h2>STREAMLINED END-TO-END LOGISTICS</h2>
+                <p>Get your products delivered efficiently. We take care of everything from customization to feedback. Unparalleled customer support.</p>
+
+            </div>
+        </div>
+        <div class="DDcripshon" >
+            <img src="https://images.squarespace-cdn.com/content/v1/570b5c4162cd9478edc625af/1551277649732-JLF6X4CYAO6YNSYXI5YQ/Partners-1.jpg?format=750w" alt="work opportunities" class="DDcripshonimage">
+            <div class="DDcripshontext">
+                <h2>Deliver For The Best</h2>
+                <p>Deliver for the best restaurants and stores in the city.</p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div id="footer-placeholder"></div>
+
+     <script>
+    (async () => {
+        const res = await fetch('./components/nav.html', {cache: "no-store"});
+        const html = await res.text();
+        document.getElementById('navbar-placeholder').innerHTML = html;
+        // now the DOM nodes from nav.html exist — initialize JS behavior
+        if (typeof window.initNav === 'function') window.initNav();
+    })();
+
+
+
+    (async () => {
+        const res = await fetch('./components/footer.html', {cache: "no-store"});
+        const html = await res.text();
+        document.getElementById('footer-placeholder').innerHTML = html;
+        // now the DOM nodes from nav.html exist — initialize JS behavior
+        
+    })();
+  </script>
+</body>
+</html>

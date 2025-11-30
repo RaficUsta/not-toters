@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliver for us</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/deliver.css">
+    <script src="../js/nav.js"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    <div class="DFTparent">
+        <h1>Deliver for us</h1>
+        <h3>We Offer</h3>
+    </div>
+    <div class="DDcripshonParent">
+        <div class="DDcripshon" >
+            <img src="../images/Shopper-hours.png" alt="work hours" class="DDcripshonimage">
+            <div class="DDcripshontext">
+                <h2>Flexible Work Hours</h2>
+                <p>Work when you're available. You choose the hours.</p>
+
+            </div>
+        </div>
+        <div class="DDcripshon" >
+            <img src="../images/Shoppers-earn.png" alt="earn" class="DDcripshonimage">
+            <div class="DDcripshontext">
+                <h2>Competitive Earnings</h2>
+                <p>Earn more when you work more. We reward hard work.</p>
+
+            </div>
+        </div>
+        <div class="DDcripshon" >
+            <img src="../images/Shoppers-earn-more.png" alt="work opportunities" class="DDcripshonimage">
+            <div class="DDcripshontext">
+                <h2>Deliver For The Best</h2>
+                <p>Deliver for the best restaurants and stores in the city.</p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="DFTparent">
+        
+        <h3 style="max-width: 1000px; text-align: center;">We're looking for young, tech-savvy drivers to deliver for our fast-growing startup. 
+            <br>
+            If this is you, propose your services by filling the form.</h3>
+    </div>
+    <div class="form-container">
+    <label class="Name">Name <span class="required">(required)</span></label>
+
+    <div class="form-group two-columns">
+        <div>
+            <label class="FLName">First Name </label>
+            <input type="text" />
+        </div>
+
+        <div>
+            <label class="FLName">Last Name</label>
+            <input type="text" />
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Phone Number <span class="required">(required)</span></label>
+        <input type="text" />
+    </div>
+
+    <div class="form-group">
+        <label>Nationality <span class="required">(required)</span></label>
+        <input type="text" />
+    </div>
+
+
+    <div class="form-group">
+    <label>In which area would you like to work? <span class="required">(required)</span></label>
+    <select>
+        <option value="" disabled selected hidden>Select an option</option>
+        <option>Select 1</option>
+        <option>Select 2</option>
+        <option>Select 3</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label>Languages <span class="required">(required)</span></label>
+
+    <div>
+        <input type="checkbox" id="lang-arabic">
+        <label for="lang-arabic">Arabic</label>
+    </div>
+
+    <div>
+        <input type="checkbox" id="lang-english">
+        <label for="lang-english">English</label>
+    </div>
+
+    <div>
+        <input type="checkbox" id="lang-french">
+        <label for="lang-french">French</label>
+    </div>
+
+    <div>
+        <input type="checkbox" id="lang-other">
+        <label for="lang-other">Other</label>
+    </div>
+</div>
+
+<div class="form-group">
+    <label>Type of transportation <span class="required">(required)</span></label>
+
+    <div>
+        <input type="radio" name="transport" id="motorbike">
+        <label for="motorbike">Motorbike</label>
+    </div>
+
+    <div>
+        <input type="radio" name="transport" id="car">
+        <label for="car">Car</label>
+    </div>
+
+    <div>
+        <input type="radio" name="transport" id="both">
+        <label for="both">I have both a motorbike and a car</label>
+    </div>
+
+    <div>
+        <input type="radio" name="transport" id="none">
+        <label for="none">I don't own a vehicle</label>
+    </div>
+</div>
+
+<div class="form-group">
+    <label>Date of Birth <span class="required">(required)</span></label>
+    <input type="date" />
+</div>
+    <div class="form-button-container">
+        <button type="submit" class="form-submit-button">Join Not Toters</button>
+
+    </div>
+</div>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+    (async () => {
+        const res = await fetch('./components/nav.html', {cache: "no-store"});
+        const html = await res.text();
+        document.getElementById('navbar-placeholder').innerHTML = html;
+        // now the DOM nodes from nav.html exist — initialize JS behavior
+        if (typeof window.initNav === 'function') window.initNav();
+    })();
+
+
+
+    (async () => {
+        const res = await fetch('./components/footer.html', {cache: "no-store"});
+        const html = await res.text();
+        document.getElementById('footer-placeholder').innerHTML = html;
+        // now the DOM nodes from nav.html exist — initialize JS behavior
+        
+    })();
+  </script>
+    
+</body>
+</html>

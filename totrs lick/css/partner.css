@@ -1,0 +1,35 @@
+.home-image-container{
+    width: 100%;
+    height: 400px;
+    
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+    text-align: center; 
+    background: url('https://images.squarespace-cdn.com/content/v1/570b5c4162cd9478edc625af/1551699893918-QQ5RV8YFKS280IDK1WRI/IMG_0725+%281%29.jpg?format=2500w');
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+   
+}
+.InImageText{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    
+    width: 80%;
+}
+.ImageText{
+    color: white;
+    font-size: 3.5em;
+    font-weight: bold;
+}
+.DDcripshonParent{
+    padding-bottom: 100px;
+}
